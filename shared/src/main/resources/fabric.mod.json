@@ -22,5 +22,14 @@
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "parent": "soundcategories",
+      "update_checker": false
+    },
+    "modmenu:api": true,
+    "modmenu:parent": "soundcategories"
   }
 }

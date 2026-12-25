@@ -23,5 +23,12 @@
     "fabricloader": "*",
     "minecraft": ">=${mod_support_lowest_mc}",
     "soundcategories-shared": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "update_checker": false
+    },
+    "modmenu:api": true
   }
 }
