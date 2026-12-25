@@ -22,5 +22,11 @@
   "depends": {
     "fabricloader": "*",
     "minecraft": ">=${mod_support_lowest_mc} <=${mod_support_highest_mc}"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "update_checker": false
+    }
   }
 }

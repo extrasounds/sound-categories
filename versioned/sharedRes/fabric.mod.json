@@ -16,5 +16,12 @@
   "environment": "client",
   "mixins": ${moduleMixins},
   "entrypoints": {
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "parent": "soundcategories",
+      "update_checker": false
+    }
   }
 }

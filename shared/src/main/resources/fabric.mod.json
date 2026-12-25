@@ -18,5 +18,13 @@
     "soundcategories.shared.mixins.json"
   ],
   "entrypoints": {
-  }
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "parent": "soundcategories",
+      "update_checker": false
+    }
+}
+
 }
